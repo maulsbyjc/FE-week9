@@ -1,0 +1,22 @@
+{
+    "name": "war-game",
+    "version": "1.0.0",
+    "description": "Creating an application that will automatically play a game of WAR between two players.",
+    "main": "war_game.js",
+    "scripts": {
+      "test": "mocha"
+    },
+    "keywords": [
+      "war",
+      "card",
+      "game",
+      "mocha",
+      "chai"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+      "chai": "^4.3.10",
+      "mocha": "^10.2.0"
+    }
+  }
